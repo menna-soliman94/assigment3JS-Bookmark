@@ -67,7 +67,7 @@ function displaySites(array) {
 
 
 function validateName() {
-    var regex = /^[a-zA-Z0-9]{3,}$/
+    var regex = /^\w{3,}(\s+\w+)*$/
     var errorMsg = document.getElementById("nameMsg")
     if (regex.test(siteName.value) == true) {
         siteName.classList.add("is-valid")
@@ -86,7 +86,7 @@ function validateName() {
 
 
 function validateUrl() {
-    var regex = /^https?:\/\/(www\.)?[-a-zA-Z0-9@:%._\+~#=]{1,256}\.[a-zA-Z0-9()]{1,6}\b([-a-zA-Z0-9()!@:%_\+.~#?&\/\/=]*)$/
+    var regex = /^(https?:\/\/)?(w{3}\.)?\w+\.\w{2,}\/?(:\d{2,5})?(\/\w+)*$/
     var errorMsg = document.getElementById("urlMsg")
     if (regex.test(siteUrl.value) == true) {
         siteUrl.classList.add("is-valid")
