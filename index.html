@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmark</title>
+    <link rel="shortcut icon" href="star.png" type="image/x-icon" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <section class="d-flex justify-content-center align-items-center py-5">
+          <h1 class="py-2 position-relative">Bookmarker</h1>
+        </section>
+        <section class="bookmark-body py-4">
+          <h2 class="text-center">
+            <i class="fa-solid fa-bookmark"></i>Bookmark your favorite sites<i
+              class="fa-solid fa-bookmark"
+            ></i>
+          </h2>
+          <div class="d-flex flex-column pt-3">
+            <label for="site-name" class="fw-semibold pb-2"
+              ><i class="fa-solid fa-book-bookmark me-2"></i>Site Name</label
+            >
+            <input
+              oninput="validateName()"
+              class="form-control rounded-2 fw-medium"
+              type="text"
+              name="site-name"
+              id="site-name"
+              placeholder="Bookmark Name"
+            />
+            <p id="nameMsg" class="alert alert-danger d-none">Invalid</p>
+          </div>
+          <div class="d-flex flex-column pt-4">
+            <label for="site-url" class="fw-semibold pb-2"
+              ><i class="fa-solid fa-link me-2"></i>Site URL</label
+            >
+            <input
+              oninput="validateUrl()"
+              class="form-control rounded-2 fw-medium"
+              type="url"
+              name="site-url"
+              id="site-url"
+              placeholder="Website URL"
+            />
+            <p id="urlMsg" class="alert alert-danger d-none">Invalid</p>
+          </div>
+          <div class="d-flex justify-content-center align-items-center pt-4">
+            <button
+              onclick="addSite()"
+              class="border-1 px-5 py-2 fw-medium rounded-2"
+            >
+              Submit
+            </button>
+          </div>
+        </section>
+        <section class="py-4">
+          <table class="table text-center bg-white">
+            <thead>
+              <tr>
+                <th scope="col">Index</th>
+                <th scope="col">Website Name</th>
+                <th scope="col">Visit</th>
+                <th scope="col">Delete</th>
+              </tr>
+            </thead>
+            <tbody id="row-data">
+              <!-- <tr>
+                <th scope="row" class="p-3">1</th>
+                <td class="p-3">Facebook</td>
+                <td>
+                  <a href="${array[i].url}" target="_blank">
+                    <button class="btn-visit text-white border-1 rounded-2">
+                      <i class="fa-solid fa-eye"></i>
+                      <span>Visit</span>
+                    </button>
+                  </a>
+                </td>
+                <td>
+                  <button
+                    onclick="deleteSite()"
+                    class="btn-delete text-white border-1 rounded-2"
+                  >
+                    <i class="fa-solid fa-trash-can"></i>
+                    <span>Delete</span>
+                  </button>
+                </td>
+              </tr> -->
+
+              <!-- <tr>
+                <th scope="row" class="p-3">2</th>
+                <td class="p-3">Linkedin</td>
+                <td>
+                  <button class="btn-visit text-white border-1 rounded-2">
+                    <i class="fa-solid fa-eye"></i>
+                    <span>Visit</span>
+                  </button>
+                </td>
+                <td>
+                  <button class="btn-delete text-white border-1 rounded-2">
+                    <i class="fa-solid fa-trash-can"></i>
+                    <span>Delete</span>
+                  </button>
+                </td>
+              </tr> -->
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </main>
+    <script src="JS/main.js"></script>
+    <script src="JS/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
